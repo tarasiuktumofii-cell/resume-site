@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tymofii Tarasiuk — Resume</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap');
+
+    body {
+      font-family: 'IBM Plex Mono', monospace;
+      background-color: #ffffff;
+      color: #1e2a35;
+      margin: 0;
+      padding: 0;
+      line-height: 1.8;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 2.4em;
+      font-weight: 600;
+      margin-bottom: 0;
+    }
+
+    .contact a {
+      color: #356d9a;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    h2 {
+      margin-top: 40px;
+      font-size: 1.3em;
+      color: #314b63;
+      border-bottom: 1px solid #dce3ea;
+      padding-bottom: 5px;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    li::before {
+      content: "• ";
+      color: #356d9a;
+    }
+
+    .skills-columns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .skills-columns div {
+      flex: 1 1 300px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        margin: 20px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Tymofii Tarasiuk</h1>
+    <p>Kyiv, Ukraine</p>
+    <p class="contact">
+      <a href="https://t.me/tymofii09">Telegram</a> |
+      <a href="https://x.com/nomoneylabs">X (Twitter)</a> |
+      <a href="mailto:tarasiuktumofii@gmail.com">tarasiuktumofii@gmail.com</a>
+    </p>
+
+    <h2>Professional Summary</h2>
+    <p>Research-driven analyst focused on the cryptocurrency market and the Web3 ecosystem. Specializing in on-chain analytics, tokenomics, market trends, and risk assessment. Conducting in-depth evaluations of project logic, ecosystem growth mechanics, and long-term value factors. Objective approach to data analysis focused on key metrics and well-grounded analytical decisions.</p>
+
+    <h2>Education</h2>
+    <p><strong>Taras Shevchenko National University of Kyiv</strong><br />
+    Bachelor’s Degree in Finance (Sep 2024 – Present)<br />
+    Coursework focus: Financial analysis, capital markets, macroeconomics, risk assessment</p>
+
+    <h2>Research Experience</h2>
+    <ul>
+      <li>Conducted on-chain analysis of Layer 1, Layer 2, and DeFi protocols, tracking wallet activity, liquidity flows, and network growth metrics</li>
+      <li>Analyzed tokenomics models — supply schedules, incentive mechanisms, and sustainability</li>
+      <li>Evaluated Web3 projects based on fundamentals, ecosystem development, and market positioning</li>
+      <li>Researched market cycles, narratives, and macro factors influencing investor behavior</li>
+      <li>Produced structured insights to assess risk profiles and potential market scenarios</li>
+    </ul>
+
+    <h2>Core Skills</h2>
+    <div class="skills-columns">
+      <div>
+        <p><strong>Analytical & Technical</strong></p>
+        <ul>
+          <li>On-chain Analysis</li>
+          <li>Crypto Market & Sector Research</li>
+          <li>Tokenomics (supply mechanics, incentives, emissions)</li>
+          <li>Trend Identification & Data Interpretation</li>
+          <li>Risk Assessment & Scenario Analysis</li>
+          <li>Web3 Ecosystem & Protocol Evaluation</li>
+        </ul>
+      </div>
+      <div>
+        <p><strong>Soft Skills</strong></p>
+        <ul>
+          <li>Critical Thinking & Logical Reasoning</li>
+          <li>High Efficiency & Self-Management</li>
+          <li>Flexibility</li>
+          <li>Mobility</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Languages</h2>
+    <ul>
+      <li>Ukrainian — Native</li>
+      <li>Russian — Native</li>
+      <li>English — B1</li>
+    </ul>
+  </div>
+</body>
+</html>
